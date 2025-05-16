@@ -5,9 +5,6 @@ List of simpler software that should come pre-installed on all company computers
 *  **Calculator:** [SpeedCrunch](https://heldercorreia.bitbucket.io/speedcrunch/)
 *  **Personal Note Tools:** [Obsidian](https://obsidian.md/)
 *  **Code Editor:** [Visual Studio Code](https://code.visualstudio.com/)
-*  **txt:** txt
-*  **txt:** txt
-*  **txt:** txt
 
 ## Collaborative Office Suite Tools
 Todo, potential choices:
