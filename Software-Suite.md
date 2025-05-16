@@ -9,13 +9,54 @@ List of simpler software that should come pre-installed on all company computers
 *  **txt:** txt
 *  **txt:** txt
 
+## Collaborative Office Suite Tools
+Todo, potential choices:
+Google Office Suite
+https://nextcloud.com/office/
+https://www.onlyoffice.com/
+https://www.collaboraonline.com/code/
+
+## Communication
+
+### Text Chat
+Todo, potential choices:
+Slack
+https://pumble.com/
+https://business.teamspeak.com/ <-- why the fuck does the US army use this?
+https://zulip.com/
+https://element.io/ <-- Not FOSS btw
+https://mattermost.com/pricing/
+https://www.rocket.chat/ <-- has history of fucking with licence
+
+### Video Meetings
+GOOD OL' TRUSTWORTHY GOOGLE MEETS BAYBEEEY
+https://meet.jit.si/
+
+## Knowledge Base
+https://www.wikimatrix.org/
+
+## Internal Wiki
+XWiki?
+
+## External Wiki
+Mediawiki?
+
 ## Source Control
 [Gitlab CE](https://about.gitlab.com/pricing/?deployment=self-managed) is both free to self-host and very feature rich compared to alternatives like Gitea, particularly being very feature rich in management tools that make it easy to set up ownership structures and good procedures for code reviews that are vital to maintain a high standard of code quality.
+
+## Ticketing
 
 ## Art Tools
 
 ### 2D
+Gimp LOLOLOLOLOL
 
 ### 3D
 Blendah
+
+## Audio
+[Audacity](https://www.audacityteam.org/)
+
+## NAS
+https://www.openmediavault.org/
 
