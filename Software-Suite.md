@@ -44,7 +44,12 @@ Mediawiki?
 ## Source Control
 [Gitlab CE](https://about.gitlab.com/pricing/?deployment=self-managed) is both free to self-host and very feature rich compared to alternatives like Gitea, particularly being very feature rich in management tools that make it easy to set up ownership structures and good procedures for code reviews that are vital to maintain a high standard of code quality.
 
-## Ticketing
+## Project Management (Ticketing)
+Todo:
+https://www.openproject.org/blog/open-source-jira-alternative/ (CE is very limited)
+https://wekan.github.io/
+https://taiga.io/#Features (looks cool, compatible with gitlab)
+https://kanboard.org/
 
 ## Art Tools
 
@@ -59,4 +64,15 @@ Blendah
 
 ## NAS
 https://www.openmediavault.org/
+
+## User Forums
+https://www.phpbb.com/
+
+## Misc
+* [Monica](https://www.monicahq.com/) for keeping files on partners and important contacts
+* [FrappeHR](https://frappe.io/hr) for handling HR and recriutment process. Also creates timesheets if those are legally required. Payslip generation.
+
+### File Uploading
+https://chibisafe.app/
+https://github.com/farisc0de/Uploady
 
