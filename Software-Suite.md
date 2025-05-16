@@ -3,8 +3,8 @@ List of simpler software that should come pre-installed on all company computers
 
 *  **Image Viewer:** [Image Glass](https://imageglass.org/)
 *  **Calculator:** [SpeedCrunch](https://heldercorreia.bitbucket.io/speedcrunch/)
-*  **txt:** txt
-*  **txt:** txt
+*  **Personal Note Tools:** [Obsidian](https://obsidian.md/)
+*  **Code Editor:** [Visual Studio Code](https://code.visualstudio.com/)
 *  **txt:** txt
 *  **txt:** txt
 *  **txt:** txt
@@ -36,10 +36,13 @@ https://meet.jit.si/
 https://www.wikimatrix.org/
 
 ## Internal Wiki
-XWiki?
+todo:
+XWiki
+https://b3log.org/siyuan/en/
 
 ## External Wiki
-Mediawiki?
+Todo:
+Mediawiki
 
 ## Source Control
 [Gitlab CE](https://about.gitlab.com/pricing/?deployment=self-managed) is both free to self-host and very feature rich compared to alternatives like Gitea, particularly being very feature rich in management tools that make it easy to set up ownership structures and good procedures for code reviews that are vital to maintain a high standard of code quality.
@@ -68,11 +71,14 @@ https://www.openmediavault.org/
 ## User Forums
 https://www.phpbb.com/
 
+## Translation
+Todo
+https://www.accent.reviews/
+https://traduora.co/
+
 ## Misc
 * [Monica](https://www.monicahq.com/) for keeping files on partners and important contacts
-* [FrappeHR](https://frappe.io/hr) for handling HR and recriutment process. Also creates timesheets if those are legally required. Payslip generation.
-
-### File Uploading
-https://chibisafe.app/
-https://github.com/farisc0de/Uploady
+* [FrappeHR](https://frappe.io/hr) for handling HR and recruitment process. Also creates timesheets if those are legally required. Payslip generation.
+* [Uploady](https://github.com/farisc0de/Uploady) or [chibisafe](https://chibisafe.app/) to handle file uploading for sharing from our servers.
+* [Invoice Ninja](https://www.invoiceninja.org/) for handling invoices, assuming no other app already does this.
 
