@@ -67,7 +67,9 @@ Blendah
 https://www.openmediavault.org/
 
 ## User Forums
-https://www.phpbb.com/
+https://www.phpbb.com/  
+or
+https://www.simplemachines.org/  
 
 ## Translation
 Todo
