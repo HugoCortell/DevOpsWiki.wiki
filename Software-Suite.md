@@ -33,9 +33,7 @@ https://meet.jit.si/
 https://www.wikimatrix.org/  
 
 ## Internal Wiki
-todo:  
-XWiki  
-https://b3log.org/siyuan/en/
+XWiki has more features, but dokuwiki is lighter, has more plugins, and stores pages as raw files rather than entries on a database which negates any risk of vendor lock-in. Also need to look into: https://b3log.org/siyuan/en/
 
 ## External Wiki
 Todo:  
